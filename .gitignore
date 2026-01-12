@@ -1,0 +1,12 @@
+# Mac system files
+.DS_Store
+
+# Node modules (if you add them later)
+node_modules/
+
+# Editor files
+.vscode/
+.idea/
+
+# Log files
+*.log
